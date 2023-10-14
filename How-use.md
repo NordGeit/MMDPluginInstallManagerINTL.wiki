@@ -1,11 +1,15 @@
 THE ENEMY ASCENDED BEYOND YOUR CONTROL
+
 OR WAS THAT ALL YOUR INTENTION?
+
 THEY HAVE MANAGED TO DEMOLISH WHATEVER WE MADE
+
 BUT YOU'RE FAILING TO COMPREHEND...
 
 'scuse me, was listening to Roar of the Jungle Dragon
 
 So, how use thing?
+
 Upon opening the program, this window will appear, telling you to find your copy of MMD.
 
 ![image](https://github.com/NordGeit/MMDPluginInstallManagerINTL/assets/99601292/b8ef0584-b90a-4461-857d-d4449c98f911)
