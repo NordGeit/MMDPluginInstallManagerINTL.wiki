@@ -45,4 +45,4 @@ It then opens the readme file. You can then check to see if it's in there by ope
 Installation succeeded. Yep, this plugin does nothing, except to facilitate the installation of other plugins.
 Have fun, and don't mix MMPlus and Effekseer!
 
-As for other lists, the builds on this INTL github has a more frequently updated list, and the build available here pulls from this github. You're free, however, to open up and replace your own list, or if you actually know C#, add a feature to load local lists.
+As for other lists, the builds on this INTL github has a more frequently updated list, and the build available here pulls from this github. You're free, however, to make a fork and replace with your own list, or if you actually know C#, add a feature to load local lists.
